@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/e-plantShopping/static/css/main.31951004.css",
+    "main.js": "/e-plantShopping/static/js/main.d2396a37.js",
+    "index.html": "/e-plantShopping/index.html",
+    "main.31951004.css.map": "/e-plantShopping/static/css/main.31951004.css.map",
+    "main.d2396a37.js.map": "/e-plantShopping/static/js/main.d2396a37.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31951004.css",
+    "static/js/main.d2396a37.js"
+  ]
+}
